@@ -1,26 +1,38 @@
 # Quantize for LUNA
 
-**R-McG · Version 0.4.2 · Editing / MIDI / Workflow**
+**Make audio loops and MIDI parts share the same groove.**
 
-Transfer the feel of one performance to another. Capture grooves from audio or MIDI, save reusable templates, and tighten selected audio clips and MIDI notes with adjustable timing, swing and LUNA’s native audio algorithms.
+Capture timing from an audio or MIDI clip, apply it to selected clips and notes, and dial in timing, swing and MIDI accents. Save grooves to use again in your next session.
 
-## What it adds
+**R-McG · Version 0.5.0 · Editing / MIDI / Workflow**
 
-LUNA already provides grid quantize, swing, strength and range controls. Quantize adds a reusable groove library, groove capture from audio or MIDI, supported groove-file imports, independent groove timing and MIDI velocity amounts, and a reviewed workflow for applying the same groove across selected audio clips and MIDI notes.
+## What it adds to LUNA
 
-The library includes 12 original grooves. Imported and captured grooves are saved locally in **My Grooves**. Audio can use Polyphonic, Monophonic, LUNA Razor Blade, LUNA Polyphonic or Varispeed. Varispeed deliberately changes pitch with timing; the other choices preserve the pitch of the prepared audio.
+LUNA already provides grid quantize, swing, strength and range controls. Quantize adds groove capture from audio or MIDI, a reusable groove library, supported groove-file imports, and independent timing and MIDI velocity amounts. Apply the same groove across selected audio clips and MIDI notes, with a preview before you commit the edit.
+
+Includes 12 original grooves and a compact interface built with the official LUNA UI kit. Imported and captured grooves stay in **My Grooves** for your next session.
 
 ## Install
 
-Requires LUNA 3.1.2 or later. Tested on macOS.
+Requires LUNA 3.1.2 or later. Tested on macOS; Windows has not been verified.
 
-Install through LUNA’s Add On installer using this public repository, or install the folder manually:
+1. Choose **Install in LUNA** on the [Quantize page in UA Universe](https://universe.uaudio.com/discover/gh_com.rmcg.quantize), or [download Quantize 0.5.0](https://github.com/rmcgaughey-prog/Quantize-LUNA-Add-On/releases/download/v0.5.0/Quantize-LUNA-0.5.0.lunaaddon) and open the `.lunaaddon` file in LUNA.
+2. Complete LUNA’s install or update prompt. Save important grooves separately before replacing an existing installation; LUNA may reset Add On storage during replacement.
+3. Open a session, then choose **Add Ons → Windows → Quantize**. If the new version is not shown, save and close your session, then relaunch LUNA.
 
-1. Choose **Code → Download ZIP** on GitHub and extract it.
-2. Copy the extracted folder containing `manifest.json` into `/Library/Application Support/Universal Audio/LUNA/Add Ons/` on macOS. Administrator approval may be required.
-3. Open a session in LUNA and choose **Add Ons → Windows → Quantize**.
+No Node.js installation, API key or additional plug-in is required.
 
-No Node.js installation, account, API key or additional plug-in is required.
+## First groove transfer
+
+1. Select a short reference phrase on one audio track, or select reference MIDI notes.
+2. Choose **Capture Audio Groove** for audio or **Capture Groove** for MIDI. Review the detected hits, choose the base grid, name the groove and save it.
+3. Select a destination timeline range across the audio and instrument tracks you want to tighten. Choose **Apply to Selection…**.
+4. Review each audio clip’s hits, choose its LUNA algorithm and set **Timing**. A partial amount can retain more of the original feel.
+5. Stop playback and recording, then choose **Apply to Selection**. Compare the result; the whole audio/MIDI operation is one LUNA Undo step.
+
+The main window’s bottom **Apply Groove / Apply Quantize** button applies MIDI only. Use **Apply to Selection…** for audio or a mixed selection.
+
+Audio can use Polyphonic, Monophonic, LUNA Razor Blade, LUNA Polyphonic or Varispeed. Varispeed intentionally changes pitch with timing; the other choices preserve the pitch of the prepared audio.
 
 ## Use a groove
 

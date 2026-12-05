@@ -6,14 +6,15 @@
   <meta name="color-scheme" content="dark">
   <title>Quantize · R-McG</title>
   <link rel="icon" type="image/png" href="assets/quantize-icon.png">
+  <link rel="stylesheet" href="luna-tokens.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="shell">
     <header class="titlebar">
       <div class="brand">
-        <img class="brand-icon" src="assets/quantize-icon.png" width="52" height="52" alt="">
-        <div><h1>Quantize</h1><span class="subtitle">Audio & MIDI quantize · v0.4.2</span></div>
+        <img class="brand-icon" src="assets/quantize-icon.png" width="24" height="24" alt="">
+        <div><h1>Quantize</h1><span class="subtitle">Audio & MIDI quantize · v0.5.0</span></div>
       </div>
       <div class="host-status"><span id="connection-light" class="light"></span><span id="connection">Connecting to LUNA…</span></div>
       <span class="wordmark">R-McG</span>
@@ -32,9 +33,10 @@
           <button type="button" data-library="favorites" aria-pressed="false" title="Favorites" aria-label="Favorites">★</button>
         </div>
         <div class="search">
-          <input id="search" type="search" aria-label="Search grooves" placeholder="Search grooves">
+          <input id="search" type="search" aria-label="Search grooves" placeholder="">
           <select id="family" aria-label="Groove family"><option value="">All styles</option></select>
         </div>
+        <div class="library-columns" aria-hidden="true"><span>Groove</span><span>Grid</span><span>★</span></div>
         <ul id="grooves" class="grooves" aria-label="Grooves"></ul>
         <div id="empty-library" class="empty-library" hidden>No matching grooves</div>
         <div class="library-actions" id="drop-zone">
@@ -103,8 +105,8 @@
     </div>
   </main>
 
-  <dialog id="discovery-dialog">
-    <form method="dialog" class="dialog-top"><h2>Find Installed Grooves</h2><button aria-label="Close" value="close">×</button></form>
+  <dialog id="discovery-dialog" aria-labelledby="discovery-title">
+    <form method="dialog" class="dialog-top"><h2 id="discovery-title">Find Installed Grooves</h2><button aria-label="Close" value="close">×</button></form>
     <p>Choose a folder to scan. LUNA may ask you to allow access. Imports stay on this computer.</p>
     <div id="sources" class="sources"></div>
     <div class="dialog-actions"><button type="button" id="scan-folder">Browse Folder…</button><button type="button" id="rescan" hidden>Rescan Approved Folders</button></div>
@@ -112,9 +114,9 @@
     <div id="scan-results"></div>
   </dialog>
 
-  <dialog id="midi-dialog">
+  <dialog id="midi-dialog" aria-labelledby="midi-title">
     <form method="dialog">
-      <h2>Import MIDI Groove</h2>
+      <h2 id="midi-title">Import MIDI Groove</h2>
       <p id="midi-name"></p>
       <label class="compact">Reference track <select id="midi-track"></select></label>
       <label class="compact">Base grid <select id="midi-base"><option value="960">1/4</option><option value="480">1/8</option><option value="320">1/8 Triplet</option><option value="240" selected>1/16</option><option value="160">1/16 Triplet</option><option value="120">1/32</option></select></label>
@@ -122,16 +124,16 @@
     </form>
   </dialog>
 
-  <dialog id="capture-dialog">
+  <dialog id="capture-dialog" aria-labelledby="capture-title">
     <form method="dialog">
-      <h2>Capture Groove</h2>
+      <h2 id="capture-title">Capture Groove</h2>
       <label class="compact">Name <input id="capture-name" required maxlength="120"></label>
       <label class="compact">Base grid <select id="capture-base"><option value="960">1/4</option><option value="480">1/8</option><option value="320">1/8 Triplet</option><option value="240" selected>1/16</option><option value="160">1/16 Triplet</option><option value="120">1/32</option></select></label>
       <div class="dialog-actions"><button value="cancel" formnovalidate>Cancel</button><button value="capture" class="primary">Save Groove</button></div>
     </form>
   </dialog>
 
-  <dialog id="audio-dialog">
+  <dialog id="audio-dialog" aria-labelledby="audio-dialog-title">
     <form method="dialog" class="dialog-top"><h2 id="audio-dialog-title">Capture Audio Groove</h2><button aria-label="Close" value="cancel">×</button></form>
     <p id="audio-source"></p>
     <label class="compact" id="audio-target-select-field" hidden>Review audio clip <select id="audio-target-select"></select></label>
