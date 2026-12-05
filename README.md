@@ -1,10 +1,8 @@
 # Quantize for LUNA
 
-**Make audio loops and MIDI parts share the same groove.**
+Make audio loops and MIDI parts share the same groove. Capture timing from an audio or MIDI clip, apply it to selected clips and notes, and dial in timing, swing and MIDI accents. Save grooves to use again in your next session.
 
-Capture timing from an audio or MIDI clip, apply it to selected clips and notes, and dial in timing, swing and MIDI accents. Save grooves to use again in your next session.
-
-**R-McG · Version 0.5.0 · Editing / MIDI / Workflow**
+**R-McG · Version 0.5.1 · Editing / MIDI / Workflow**
 
 ## What it adds to LUNA
 
@@ -16,7 +14,7 @@ Includes 12 original grooves and a compact interface built with the official LUN
 
 Requires LUNA 3.1.2 or later. Tested on macOS; Windows has not been verified.
 
-1. Choose **Install in LUNA** on the [Quantize page in UA Universe](https://universe.uaudio.com/discover/gh_com.rmcg.quantize), or [download Quantize 0.5.0](https://github.com/rmcgaughey-prog/Quantize-LUNA-Add-On/releases/download/v0.5.0/Quantize-LUNA-0.5.0.lunaaddon) and open the `.lunaaddon` file in LUNA.
+1. Choose **Install in LUNA** on the [Quantize page in UA Universe](https://universe.uaudio.com/discover/gh_com.rmcg.quantize), or [download Quantize 0.5.1](https://github.com/rmcgaughey-prog/Quantize-LUNA-Add-On/releases/download/v0.5.1/Quantize-LUNA-0.5.1.lunaaddon) and open the `.lunaaddon` file in LUNA.
 2. Complete LUNA’s install or update prompt. Save important grooves separately before replacing an existing installation; LUNA may reset Add On storage during replacement.
 3. Open a session, then choose **Add Ons → Windows → Quantize**. If the new version is not shown, save and close your session, then relaunch LUNA.
 

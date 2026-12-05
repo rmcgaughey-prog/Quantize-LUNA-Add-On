@@ -2,7 +2,7 @@
   "package_name": "Quantize",
   "id": "com.rmcg.quantize",
   "title": "Quantize",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "manufacturer": "R-McG",
   "description": "Make audio loops and MIDI parts share the same groove. Capture timing from an audio or MIDI clip, apply it to selected clips and notes, and dial in timing, swing and MIDI accents. Save grooves to use again in your next session.",
   "sdk_version": "3.1.1.44",
